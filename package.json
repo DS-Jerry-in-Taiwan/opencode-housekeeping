@@ -1,0 +1,18 @@
+{
+  "name": "@dse_jerry/opencode-housekeeping",
+  "type": "module",
+  "version": "1.0.8",
+  "description": "House-keeping plugin for OpenCode - memory, todo, and session maintenance",
+  "main": "housekeeping.ts",
+  "dependencies": {
+    "supermemory": "^4.21.1",
+    "zod": "^3.23.0"
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.15.3"
+  },
+  "devDependencies": {
+    "@types/node": "^25.8.0",
+    "typescript": "^6.0.3"
+  }
+}
